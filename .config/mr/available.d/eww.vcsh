@@ -1,0 +1,2 @@
+[$HOME/.config/vcsh/repo.d/eww.git]
+checkout = vcsh clone https://github.com/eskaton/dotfiles-eww.git eww
